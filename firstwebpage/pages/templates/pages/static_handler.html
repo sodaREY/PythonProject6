@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Привет, Мир!</title>
+   {% load static %}
+<link rel="stylesheet" href="{% static 'index.css' %}">
+
+</head>
+<body>
+
+<h1>Привет, Мир!</h1>
+
+<h4>Маркированный список</h4>
+<ul>
+    <li>Элемент 1</li>
+    <li>Элемент 2</li>
+    <li>Элемент 3</li>
+</ul>
+
+<h4>Нумерованный список</h4>
+<ol>
+    <li>Элемент 1</li>
+    <li>Элемент 2</li>
+    <li>Элемент 3</li>
+</ol>
+
+<table border="1">
+    <tr>
+        <th>Столбик 1</th>
+        <th>Столбик 2</th>
+        <th>Столбик 3</th>
+        <th>Столбик 4</th>
+        <th>Столбик 5</th>
+        <th>Столбик 6</th>
+    </tr>
+
+    {% for i in range %}
+    <tr>
+        <td>Данные</td><td>Данные</td><td>Данные</td>
+        <td>Данные</td><td>Данные</td><td>Данные</td>
+    </tr>
+    {% endfor %}
+</table>
+
+<img src="../../../images/1021.jpg" height="30" width="45"/>
+
+
+</body>
+</html>
